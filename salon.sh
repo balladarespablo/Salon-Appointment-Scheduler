@@ -2,7 +2,7 @@
 
 PSQL="psql --username=freecodecamp --dbname=salon --tuples-only -c"
 
-echo -e "Welcome to Waldo's Salon\n"
+echo -e "Welcome to Pablo's Salon\n"
 
 SERVICES=$($PSQL "SELECT * FROM services")
 SHOW_SERVICES() {
